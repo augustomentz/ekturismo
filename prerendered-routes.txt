@@ -4,6 +4,7 @@
 /frota/volvo-g7
 /frota/van-executiva
 /frota/sprinter-executiva
+/frota/van-sprinter-2013-06
 /frota/onibus-truck
 /frota/micro-onibus-semi-leito
 /frota/sprinter-03

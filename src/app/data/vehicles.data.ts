@@ -105,6 +105,29 @@ export const VEHICLES: Vehicle[] = [
     ],
   },
   {
+    id: '12',
+    slug: 'van-sprinter-2013-06',
+    name: 'Van Sprinter 2013',
+    image: 'fleet/sprinter_2013/sprinter_2013_1.jpg',
+    images: [
+      'fleet/sprinter_2013/sprinter_2013_1.jpg',
+      'fleet/sprinter_2013/sprinter_2013_2.jpg',
+      'fleet/sprinter_2013/sprinter_2013_3.jpg',
+      'fleet/sprinter_2013/sprinter_2013_4.jpg',
+      'fleet/sprinter_2013/sprinter_2013_5.jpg',
+    ],
+    description:
+      'Van Sprinter 2013 para grupos de até 20 passageiros.',
+    longDescription:
+      'A Van Sprinter 2013 oferece conforto para fretamentos, excursões e traslados, com ar-condicionado e bancos reclináveis para grupos de até 20 passageiros.',
+    capacity: 20,
+    year: 2013,
+    features: [
+      'Ar-condicionado',
+      'Bancos reclináveis',
+    ],
+  },
+  {
     id: '5',
     slug: 'onibus-truck',
     name: 'Ônibus Truck 2004',
