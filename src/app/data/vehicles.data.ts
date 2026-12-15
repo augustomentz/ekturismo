@@ -107,7 +107,7 @@ export const VEHICLES: Vehicle[] = [
   {
     id: '12',
     slug: 'van-sprinter-2013-06',
-    name: 'Van Sprinter 2013',
+    name: 'Sprinter 06',
     image: 'fleet/sprinter_2013/sprinter_2013_1.jpg',
     images: [
       'fleet/sprinter_2013/sprinter_2013_1.jpg',
