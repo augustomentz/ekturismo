@@ -54,7 +54,54 @@ export const VEHICLES: Vehicle[] = [
       'Porta automática',
     ],
   },
-  { 
+  {
+    id: '13',
+    slug: 'van-09',
+    name: 'Van 09',
+    image: 'fleet/van_09/van_09_1.jpg',
+    images: [
+      'fleet/van_09/van_09_1.jpg',
+      'fleet/van_09/van_09_2.jpg',
+      'fleet/van_09/van_09_3.jpg',
+      'fleet/van_09/van_09_4.jpg',
+      'fleet/van_09/van_09_5.jpg',
+      'fleet/van_09/van_09_6.jpg',
+    ],
+    description:
+      'Van para grupos de até 15 passageiros, com ar-condicionado e bancos reclináveis.',
+    longDescription:
+      'A Van 09 é ideal para fretamentos, traslados e turismo em grupos de até 15 passageiros. Conta com ar-condicionado e bancos reclináveis para uma viagem mais confortável.',
+    capacity: 15,
+    year: '09',
+    features: [
+      'Ar-condicionado',
+      'Bancos reclináveis',
+    ],
+  },
+  {
+    id: '14',
+    slug: 'van-08',
+    name: 'Van 08',
+    image: 'fleet/van_08/van_08_1.jpg',
+    images: [
+      'fleet/van_08/van_08_1.jpg',
+      'fleet/van_08/van_08_2.jpg',
+      'fleet/van_08/van_08_3.jpg',
+      'fleet/van_08/van_08_4.jpg',
+      'fleet/van_08/van_08_5.jpg',
+      'fleet/van_08/van_08_6.jpg',
+    ],
+    description:
+      'Van para grupos de até 16 passageiros, com ar-condicionado.',
+    longDescription:
+      'A Van 08 é indicada para fretamentos, traslados e turismo em grupos de até 16 passageiros, com ar-condicionado para maior conforto durante o trajeto.',
+    capacity: 16,
+    year: '08',
+    features: [
+      'Ar-condicionado',
+    ],
+  },
+  {
     id: '3',
     slug: 'spin-2018',
     name: 'Spin 2018',
